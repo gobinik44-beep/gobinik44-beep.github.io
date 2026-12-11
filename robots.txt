@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gobinik44-beep.github.io/sitemap.xml
+Sitemap: https://gobinik44-beep.github.io/anatolia-media/sitemap.xml
+Sitemap: https://gobinik44-beep.github.io/anatolia-media/news-sitemap.xml
